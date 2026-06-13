@@ -1,0 +1,127 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    <title>Step {{step_indx}} | The Journey</title>
+{% endblock %}
+
+{% set percentage = (step_indx * 100) // total_cont %}
+
+{% block body %}
+<!-- start main -->
+ <div class="main" id="journey">
+    <!-- progress-bar -->
+     <div class="progress-container">
+            <div class="progress-bar" style="width: {{ percentage }}%;"></div>
+    </div>
+    <!-- alert -->
+        <p class="alert">Use Page buttons to go back</p>
+
+        <!-- decorator-img -->
+        <div class="auth-image-side" id="image-left">
+            <img src="../static/images/undraw_clouds_bmtk.svg" alt="Decoration">
+        </div>
+    <!-- start container -->
+    <div class="container">
+
+        <div class="title-sec">
+            <h1>{{part.metadata.part_name}}</h1>
+            <p>{{part.metadata.description}}</p>
+        </div>
+
+        <article>
+            <!-- content title -->
+            {% if step.title %}
+                <h2 class="content-title">{{ step.title }}</h2>
+            {% endif %}
+            <!-- img or videos -->
+            {% if step.media %}
+            <div class="media-wrapper">
+                {% for item in step.media %}
+                    {% if item.type == "img" and item.url %}
+                        <img src="{{ item.url }}" class="responsive-img" style="max-width:100%;" loading="lazy" >
+                    {% elif item.type == "video" and item.url %}
+                        <video src="{{ item.url }}" controls class="responsive-video"></video>
+                    {% endif %}
+                {% endfor %}
+                </div>
+            {% endif %}
+            <!-- the content txt -->
+             {% if step.type == "story" %}
+                {% for paragraph in step.text %}
+                    <p class="content-text">{{ paragraph | safe }}</p>
+                {% endfor %}
+            <!-- quiz -->
+            {% elif step.type == "quiz" %}
+            <div class="quiz-box">
+                    <h3 class="question">{{ step.question }}</h3>
+                    <form method="POST" action="/journey">
+                        {% for option in step.options %}
+                            <label class="option-card">
+                                <input type="radio" name="answer" value="{{ option }}" required>
+                                <span>{{ option }}</span>
+                            </label>
+                        {% endfor %}
+                        <button type="submit" class="btn-next primary"> submit</button>
+                    </form>
+                </div>
+            {% endif %}
+            <!-- margin -->
+             {% if step.margin %}
+             <aside class="margin-section">
+                    <p class="margin">Mragin</p>
+                    <hr>
+                    {% for margin in step.margin%}
+                        <ul class="margin-item">
+                            {% if margin.text %}
+                                <li class="margin-text"><small> {{ margin.text }}</small></li>
+                            {% endif %}
+                            {% if margin.small_img %}
+                                <img src="{{ margin.small_img }}" class="margin-img">
+                            {% endif %}
+                        </ul>
+                    {% endfor %}
+                </aside>
+            {% endif %}
+            <!-- btns -->
+             {% if step.type != "quiz" %}
+
+                <div class="btn-group">
+
+                    {% if prev_type == "quiz" %}
+
+                         <a class="btn-jrny" href="/navigate/next">NEXT</a>
+                    {% else %}
+                        <a class="btn-jrny" href="/navigate/back"><i class="fa-solid fa-backward"></i></a>
+                        <a class="btn-jrny" href="/navigate/next">NEXT</a>
+                    {% endif %}
+
+                </div>
+            {% endif %}
+            <!-- references -->
+            {% if step.references %}
+            <footer class="references-footer">
+                <details>
+                    <summary style="cursor:pointer;"> Sources and references</summary>
+                    <ul>
+                        {% for ref in step.references %}
+                            {% if ref.type == "book"%}
+                                <li>{{ ref.cont}}</li>
+                            {% endif %}
+                            <li><a href="{{ref.link}}"style="cursor:pointer;" target="_blank" >{{ref.title}}</a></li>
+                        {% endfor %}
+                    </ul>
+                </details>
+            </footer>
+            {% endif %}
+
+
+
+
+
+        </article>
+
+    </div>
+    <!-- end container -->
+ </div>
+ <!-- end main -->
+  {% endblock %}

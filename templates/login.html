@@ -1,0 +1,27 @@
+<!-- extending layout -->
+{% extends "layout.html" %}
+
+{% block title %} <title>Log In</title> {% endblock %}
+
+{% block body %}
+<!-- Start main -->
+<div class="main" id="registration">
+    <!-- Start container -->
+    <div class="container">
+
+        <form action="/login" method="post">
+            <input type="text" name="username" placeholder="Username" autocomplete="off" required>
+            <input type="password" name="password" placeholder="Password" autocomplete="off" required>
+            <button type="submit">Log in</button>
+        </form>
+        
+        <p class="notice">By clicking "Create Account", you accept Medium's Terms of Service and
+         Privacy Policy.This site uses reCaptcha and the Google Privacy Policy
+          and Terms of Service apply.</p>
+    </div>
+    <!-- end container -->
+</div>
+<!-- End main -->
+
+
+{% endblock %}

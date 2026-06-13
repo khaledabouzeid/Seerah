@@ -1,0 +1,40 @@
+<!-- extending layout -->
+{% extends "layout.html" %}
+
+{% block title %}<title>Registration</title>{% endblock %}
+
+{% block body %}
+<!-- Start main -->
+<div class="main" id="registration">
+   <!-- start container -->
+   <div class="container">
+
+      <h2> Join The Learning Journey</h2>
+      <p class="auth-subtitle">Create an account to save your progress in the Seerah story.</p>
+
+      <!-- form -->
+     <form action="/register" method="post">
+        <input type="text" name="username" placeholder="Username" autocomplete="off" required>
+        <input type="email" name="email" placeholder="Email" autocomplete="off" required>
+        <input type="password" name="password"  placeholder="Password" autocomplete="off" required>
+        <input name="confirmation" placeholder="Confirm Password" type="password" autocomplete="off" required>
+
+        <button type="submit"> Create account</button>
+
+     </form>
+
+     <!-- button -->
+     <p class="u-form"><a href="/">Back to start</a></p>
+     <!-- forming -->
+     <p class="u-form">Already have an account? <a href="/login">Sign in</a></p>
+     <!-- notice -->
+     <p class="notice">By clicking "Create Account", you accept Medium's Terms of Service and
+         Privacy Policy.This site uses reCaptcha and the Google Privacy Policy
+          and Terms of Service apply.</p>
+   </div>
+   <!-- end container -->
+
+</div>
+<!-- End main -->
+
+{% endblock %}

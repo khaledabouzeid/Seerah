@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="../static/style.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <!-- google fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cairo+Play:wght@200..1000&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Mozilla+Text:wght@200..700&display=swap" rel="stylesheet">
+
+
+        <!-- the title -->
+        {% block title %}{% endblock %}
+
+    </head>
+
+    <body>
+    <!-- the header -->
+        {% block header %}
+        <header class="header" id ="header" >
+
+            <div class="container">
+                <div class="header-top">
+                    <div class="logo">
+                        <a href="/">Seerah</a>
+                    </div>
+                    <ul class ="nav-add">
+                        {% if session.user_id %}
+                        <li><a href="/logout" style="margin-left:80px;">logout</a></li>
+                        {% endif %}
+
+                        <ul class="nav">
+                        {% if request.path == "/login" %}
+                            <li><a href="/register" >Register</a></li>
+                        {% elif request.path == "/register" %}
+                            <li><a href="/login">Login</a></li>
+                        {% elif not session.user_id %}
+                            <li><a href="/login">Login</a></li>
+                            <li><a href="/register">Register</a></li>
+                        {% endif %}
+
+                    </ul>
+
+
+                </div>
+
+                {% if session.user_id %}
+                    <div class="greetusr">Welcome, <span>{{ session.username}}</span></div>
+
+
+                {% endif %}
+
+            </div>
+
+        </header>
+        {% endblock %}
+
+    <!-- the body -->
+        <!-- for adding -->
+
+        {% block body %}
+        {% endblock %}
+
+
+    <!-- the footer -->
+     {% block footer%}
+        <div class="footer" id="footer">
+           <div class="container">
+                <p>Copyright @ khaled Abouzeid </p>
+
+           </div>
+        </div>
+     {% endblock %}
+
+    </body>
+</html>

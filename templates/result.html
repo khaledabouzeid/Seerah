@@ -1,0 +1,47 @@
+<!-- extending layout -->
+{% extends "layout.html" %}
+
+{% block title %}<title>Result</title>{% endblock%}
+
+{%block body%}
+<!-- Start main -->
+    <div class="main">
+
+        <h1 class="font-ara"> Your score is </h1>
+        <h3> {{score}} / {{ total }}</h3>
+       {% if score !=  total %}
+       <p class="font-ara">
+        The Correct
+
+            {% if recorrect %}
+                {% for item in recorrect%}
+                <div class="recorrect-box">
+                    <p>Quiestion</p>
+                    <h4 style="color:#6c63ff;">{{item.question}}</h4>
+                    <p style="color:#27ae60;">{{item.correct}}</p>
+                    <small>{{item.explain}}</small>
+                    <br>
+
+                </div>
+
+                {% endfor %}
+            {% endif %}
+
+        </p>
+
+       {% endif %}
+
+
+        <p class="font-ara">اعادة خوض الرحلة <a href="/begin" class="btn-start"  style="background-color:var(--secondary-color);">بدأ من جديد</a></p>
+
+        <p class="font-ara">العودة <a href="/" class="btn-start"  style="margin-top:8px; background-color:var(--sec-primary-color);">الصفحة الرئيسية</a></p>
+
+
+        <!-- decorator-img -->
+        <div class="auth-image-side">
+            <img src="../static/images/undraw_tree-swing_5010.svg" alt="Decoration">
+        </div>
+    </div>
+<!-- End main -->
+
+{% endblock %}

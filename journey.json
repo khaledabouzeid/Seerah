@@ -1,0 +1,311 @@
+[
+ {
+  "metadata": {
+    "part_id": 1,
+    "part_name": "Birth",
+    "description": "The birth of the Prophet of God and the last Messenger from God"
+  },
+  "content": [
+    {
+      "type": "story",
+      "title": "Makkah",
+      "text":[
+            "In the city of Mecca, within the Arabian Peninsula, in the year 570 AD, a respected woman gave birth to a child who would change the world.",
+            "She was amazed by how easy her pregnancy had been, as it did not cause her the usual pain or exhaustion associated with childbirth.",
+            "Though she was overjoyed with her newborn, a shadow of sadness remained; the child's father had passed away in a distant city before the birth took place.",
+            "Finally, on a bright morning in the month of Rabi' al-Awwal, she delivered her baby, marking the beginning of a new era in history."
+        ],
+      "media": [
+        {"type":"img" ,"url":"/static/images/makkah-birth.jpg"},
+        {"type":"video", "url":""}
+      ],
+      "references": [
+        {"type":"book" ,"title":"", "cont":""},
+        {"type":"video","title":"badr al mishary sirah nabawiah","link":"https://www.youtube.com/watch?v=z9VlkgVyLhg&list=PLO7-UTBwXPlKmPmeOPUf_AtzBryExcPod"}
+
+      ],
+      "margin":[
+        {"text":"The Prophet was born on Monday in Rabi' al-Awwal in the year 570 AD,50 days after the incident of the elephant (this is a matter of dispute)."
+        }
+      ]
+
+    },
+
+     {
+      "type": "story",
+      "title": "Blessing to the tribe",
+      "text":[
+          "His grandfather was waiting for him and was overjoyed, as were his family and tribe, who felt that a great blessing and good fortune had come their way.",
+          "His grandfather, <b>Abdul-Muttalib ibn Hashim</b>, chose a name that was unique and honorable. He named him <b>Muhammad</b>.",
+          "When asked about the reason behind this name, he explained: 'I love that he be praised on earth by the people of the earth, and in heaven by the people of heaven'.",
+          "And so, the child's journey began with the name <b>Muhammad</b>, a name that would echo through the centuries."
+      ],
+      "media": [
+        {"type":"img" ,"url":"/static/images/blessing to tribe.jpg"},
+        {"type":"video", "url":""}
+      ],
+
+      "references": [
+        {"type":"book" ,"title":"", "cont":""},
+        {"type":"video","title":"badr al mishary sirah nabawiah","link":"https://www.youtube.com/watch?v=z9VlkgVyLhg&list=PLO7-UTBwXPlKmPmeOPUf_AtzBryExcPod"}
+
+      ],
+      "margin":[
+        {"text": "The Prophet's father was Abdullah ibn Abd al-Muttalib.\nThe Prophet's mother was Aminah bint Wahb.\nThe Prophet's grandfather was Abd al-Muttalib ibn Hashim."
+        }
+      ]
+
+    },
+    {
+      "type": "story",
+      "title": "His father",
+      "text":[
+          "The story of this child begins with a bittersweet memory; his father, <b>Abdullah ibn Abd al-Muttalib</b>, passed away before he could ever hold his son.",
+          "Only a month after his marriage to <b>Aminah bint Wahb</b>, Abdullah set out on a trading expedition to the north, unaware that his wife was carrying a child who would change history.",
+          "On his journey back, he stopped in <b>Medina</b> to visit his maternal uncles from <b>Banu Najjar</b>. However, he fell gravely ill there and passed away, leaving his family in Mecca with news of both grief and hope."
+      ],
+      "media": [
+        {"type":"img" ,"url":"/static/images/his father.jpg"},
+        {"type":"video", "url":""}
+      ],
+
+      "references": [
+        {"type":"book" ,"title":"", "cont":""},
+        {"type":"video","title":"badr al mishary sirah nabawiah","link":"https://www.youtube.com/watch?v=z9VlkgVyLhg&list=PLO7-UTBwXPlKmPmeOPUf_AtzBryExcPod"}
+
+      ],
+      "margin":[
+      ]
+
+    },
+
+
+    {
+      "type": "quiz",
+      "question": "Who is the father of the Prophet, peace and blessings be upon him?",
+      "options": ["Abdul-Muttalib ibn Hashim","Hashim ibn Abd Manaf", "Abdullah ibn Abdul-Muttalib"],
+      "answer": "Abdullah ibn Abdul-Muttalib",
+      "explanation": "The Prophet's name is Mohammed ibn Abdullah ibn Abdul-Muttalib in Hashim"
+    }
+
+
+  ]
+
+},
+
+
+{
+  "metadata": {
+    "part_id": 2,
+    "part_name": "Childhood",
+    "description": "The childhood of the Prophet of God and the last Messenger from God"
+  },
+   "content": [
+    {
+      "type": "story",
+      "title": "Childhood-environment",
+      "text":[
+          "The child was born just fifty days after the famous <b>Elephant Incident</b>, a miraculous event that protected the city of Mecca. He entered the world as an orphan, yet destined for greatness.",
+          "Following the customs of the noble Arabs at the time, he was sent to the desert as an infant. There, he was nursed by <b>Halima al-Sa'diyya</b>, a woman who would witness blessings beyond imagination.",
+          "The desert was a school for the body and mind. It offered fresh air, natural nutrition, and a clarity of thought that could only be found in the vast, harsh landscapes of the wilderness.",
+          "As he began to grow and play with other children, strange and extraordinary events started to occur around him. These signs made people notice that this was no ordinary child—events we will explore in detail later."
+      ],
+      "media": [
+        {"type":"img" ,"url":"/static/images/childhood-environment.png"},
+        {"type":"video", "url":""}
+      ],
+      "references": [
+        {"type":"book" ,"title":"", "cont":""},
+        {"type":"video","title":"badr al mishary sirah nabawiah","link":"https://www.youtube.com/watch?v=z9VlkgVyLhg&list=PLO7-UTBwXPlKmPmeOPUf_AtzBryExcPod"}
+
+      ],
+      "margin":[
+        {"text":"There was an Abyssinian king named Abraha who prepared an army of elephants to destroy the Holy Kaaba.\nWhen he reached the Quraysh, he confiscated all their wealth.\nThe only one who stood against him was Abdul-Muttalib, the grandfather of the Prophet Muhammad.\nHe called upon the people of Quraysh to rise up against Abraha and defend their wealth and rights.\nBut no one joined him.\nHowever, Abdul-Muttalib was a free and courageous man, so he went out alone to confront Abraha."}
+      ]
+
+    }
+    ,
+    {
+      "type":"story",
+      "title":"A visit to his father's grave",
+      "text":[
+          "When the child reached the age of five or six, his mother, <b>Aminah bint Wahb</b>, felt he was finally old enough for a long and meaningful journey. She decided it was time to travel far from home to visit the grave of his father, <b>Abdullah</b>.",
+          "Driven by loyalty and love for her late husband, Aminah had waited until her son was strong enough to accompany her. Along with a devoted woman named <b>Umm Ayman</b>, they set out on the arduous journey to the city where Abdullah was buried.",
+          "For the first time, young <b>Muhammad</b> stood before his father's grave. Everything he knew about his father had come from his mother's stories, and now he was facing the reality of his loss. After paying their respects, the small group began their journey back to <b>Mecca</b>."
+      ],
+      "media": [
+          {"type":"img", "url":"/static/images/visit to father grave 01.png"}
+      ],
+
+      "references": [
+          {"type":"book" , "title":"", "cont":""},
+          {"type":"video","title":"badr al mishary sirah nabawiah","link":"https://www.youtube.com/watch?v=z9VlkgVyLhg&list=PLO7-UTBwXPlKmPmeOPUf_AtzBryExcPod"}
+
+      ],
+
+
+      "margin":[
+
+      ]
+
+
+    },
+    {
+      "type":"story",
+      "title":"death",
+      "text":[
+          "On their long journey back to Mecca, tragedy struck again. <b>Aminah bint Wahb</b> fell gravely ill and passed away in the middle of the desert. At only six years old, Muhammad was left to face a profound loss—watching his mother die before his very eyes, far from his hometown.",
+          "With the help of <b>Umm Ayman</b>, the young boy buried his mother in the desert sands. These early hardships, though painful, were secretly preparing him for a destiny far greater than anyone could imagine.",
+          "They finally reached Mecca, but they did not go to his empty home. Instead, Umm Ayman took him to his grandfather, <b>Abdul-Muttalib</b>. Though he was 90 years old, his love for Muhammad was boundless, and the boy found comfort in his presence.",
+          "Muhammad grew up hearing stories of his grandfather’s legendary courage during the <b>Elephant Incident</b>—how he stood alone, fearless and unwavering, before the mighty army of <b>Abraha the Abyssinian</b>."
+      ],
+      "media": [
+              {"type":"img", "url":"/static/images/death.png"},
+              {"type":"video", "url":""}
+          ],
+
+      "references": [
+              {"type":"book" ,"title":"", "cont":""},
+              {"type":"video","title":"badr al mishary sirah nabawiah","link":"https://www.youtube.com/watch?v=z9VlkgVyLhg&list=PLO7-UTBwXPlKmPmeOPUf_AtzBryExcPod"}
+
+          ],
+
+          "margin":[
+
+          ]
+
+    },
+
+
+    {
+        "type":"quiz",
+        "question":"How old was Muhammad when his mother died?",
+
+        "options":["Around 4 - 5 ","Around 5 - 6","Around 6 - 7"],
+        "answer":"Around 5 - 6",
+        "explanation":""
+
+    },
+
+    {
+        "type":"story",
+        "title":"Who will take care of Muhammad?",
+        "text":[
+            "When <b>Umm Ayman</b> knocked on the door, <b>Abdul-Muttalib</b> opened it and looked at them. His first question was a painful one: 'Where is your mother, Muhammad?'",
+            "With tears in his eyes, the young boy could only say, 'She died... she died.' His grandfather embraced him, weeping for the loss of his daughter-in-law and the double orphanhood of his grandson.",
+            "<b>Abdul-Muttalib</b> took exceptional care of Muhammad. While other children his age were playing, he noticed that Muhammad preferred sitting with the elders of <b>Quraysh</b>, listening intently to their discussions and wisdom.",
+            "As <b>Abdul-Muttalib</b> fell seriously ill, he called for his son, <b>Abu Talib</b>. He entrusted him with Muhammad’s care, reminding him of the child's blessed nature and the great future that had been foreseen since his very birth.",
+            "Tragedy struck once more. Before Muhammad could even heal from the loss of his mother, his beloved grandfather passed away. At a young age, he had to face the world again, but now under the protection of his uncle, <b>Abu Talib</b>."
+        ],
+        "media": [
+                    {"type":"img", "url":"/static/images/how_will_take_care_of_him.png"},
+                    {"type":"video" ,"url":""}
+                ],
+
+        "references": [
+                {"type":"book" ,"title":"", "cont":""},
+                {"type":"video","title":"badr al mishary sirah nabawiah","link":"https://www.youtube.com/watch?v=z9VlkgVyLhg&list=PLO7-UTBwXPlKmPmeOPUf_AtzBryExcPod"}
+
+            ],
+        "margin":[]
+
+    },
+
+     {
+            "type":"story",
+            "title":"upgrowth",
+            "text":[
+                "Muhammad's care was now entrusted to his uncle, <b>Abu Talib</b>. Although he was a man of noble character, Abu Talib was poor, managing a small business while supporting a large family of ten children.",
+                "The young boy was raised by his uncle’s wife, <b>Fatima</b>, whom he loved dearly. Growing up in such a crowded household, Muhammad quickly became aware of the financial struggles his uncle faced.",
+                "Even at the tender age of eight, Muhammad did not want to be a burden. He approached his uncle with a request that surprised him: 'Uncle, I want to work; I am capable of it.'",
+                "Initially, <b>Abu Talib</b> hesitated, worried that his nephew was too young for the hardships of labor. But seeing the boy's determination, he eventually agreed. And so, Muhammad began his first job as a <b>shepherd</b>, tending to flocks in the hills of Mecca."
+            ],
+            "media": [
+                          {"type":"img", "url":"/static/images/upgrowth.png"},
+                          {"type":"video", "url":""}
+          ],
+           "references": [
+                    {"type":"book" ,"title":"", "cont":""},
+                    {"type":"video","title":"badr al mishary sirah nabawiah","link":"https://www.youtube.com/watch?v=z9VlkgVyLhg&list=PLO7-UTBwXPlKmPmeOPUf_AtzBryExcPod"}
+
+            ],
+            "margin":[
+                {"text":"Shepherding teaches patience, gentleness, how to lead, how to gather, and how to protect theflock from dangers."}
+
+            ]
+
+     },
+      {
+            "type":"quiz",
+            "question":"Who took care of Muhammad after his grandfather?",
+
+            "options":["His uncle Abbas","Abu Lahab","Abu Talib"],
+            "answer":"Abu Talib",
+            "explanation":"Abdul-Muttalib entrusted his son Abu Talib with the care of Muhammad before his death."
+
+
+        },
+        {
+          "type":"story",
+          "title":"Shepherd the sheep",
+          "text":[
+              "Working as a <b>shepherd</b> was not merely a chore; it was a profound school of leadership. It taught <b>Muhammad</b> the virtues of patience, gentleness, and the wisdom required to gather, lead, and protect a flock from dangers.",
+              "These qualities are the mark of a true leader, and the hills of Mecca became his training ground. For years, he lived under the open sky, learning the rhythms of nature and the responsibilities of guardianship.",
+              "Muhammad continued this work until he reached the age of 15, embodying the values of hard work and humility that would define his character throughout his life."
+          ],
+          "media": [
+                  {"type":"img", "url":"/static/images/Shepherd the sheep.png"},
+                  {"type":"video", "url":""}
+              ],
+
+          "references": [
+                  {"type":"book" ,"title":"", "cont":""},
+                  {"type":"video","title":"badr al mishary sirah nabawiah","link":"https://www.youtube.com/watch?v=z9VlkgVyLhg&list=PLO7-UTBwXPlKmPmeOPUf_AtzBryExcPod"}
+
+              ],
+          "margin":[
+              {"text":"Mohammed started working at the age of 8 as a shepherd, then worked in another field afterward."}
+
+          ]
+
+      },
+      {
+          "type":"story",
+          "title":"commerce",
+          "text":[
+                "As <b>Muhammad</b> grew older, his ambition and sense of responsibility grew with him. He approached his uncle, <b>Abu Talib</b>, with a new vision for his future.",
+                "He said to him: 'Uncle, I want to pursue a different path alongside my current work. I want to enter the world of <b>Trade</b>.'",
+                "This was a significant turning point. Transitioning from the quiet life of a shepherd to the bustling world of <b>Commerce</b> meant he would soon face the challenges of the great caravans and the markets of distant lands."
+            ],
+            "media": [
+                  {"type":"img", "url":"/static/images/commerce.png"},
+                  {"type":"video", "url":""}
+              ],
+
+          "references": [
+                  {"type":"book" ,"title":"", "cont":""},
+                  {"type":"video","title":"badr al mishary sirah nabawiah","link":"https://www.youtube.com/watch?v=z9VlkgVyLhg&list=PLO7-UTBwXPlKmPmeOPUf_AtzBryExcPod"}
+
+          ],
+          "margin":[
+              {"text":"In commerce, a merchant understands people's psychology, gains extensive experience in transactions, and develops a keen insight into people."}
+          ]
+
+      },
+       {
+            "type":"quiz",
+            "question":"Based on what you've read, how did the profession of shepherding prepare Muhammad for his future role as a leader?",
+
+            "options":["By teaching him to gather and protect","By making him wealthy quickly","By keeping him away from people entirely"],
+            "answer":"By teaching him to gather and protect",
+            "explanation":""
+
+
+        }
+
+
+
+
+   ]
+}
+]

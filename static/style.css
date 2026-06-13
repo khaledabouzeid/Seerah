@@ -1,0 +1,636 @@
+* {
+    --webkit-box-sizing: border-box;
+    --moz-box-sizing: border-box;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+
+}
+
+:root {
+    --primary-color:#27ae60;
+    --secondary-color:#e79044;
+    --sec-primary-color:#6c63ff;
+
+}
+
+
+/* ------Global----- */
+body {
+    background-color:#f7f4ed;
+    font-family: 'Tajawal', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    flex-direction:column;
+}
+
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+
+
+}
+a{
+    text-decoration: none;
+}
+
+ul li{
+    list-style:none;
+}
+
+/* --decorator img-- */
+
+#image-left{
+    width:fit-content;
+    visibility:visible;
+    left:5%;
+    top:21%
+}
+
+#image-left img{
+    max-width: 120px;
+
+}
+@media (min-width: 768px) {
+    #image-left{
+        visibility:visible;
+        top:21%;
+        left:10%;
+
+    }
+    #image-left img{
+        max-width: 160px;
+
+    }
+}
+
+.auth-image-side img{
+    max-width: 360px;
+    aspect-ratio: auto 460 / 600;
+    max-height: 600px;
+
+}
+
+.auth-image-side{
+    visibility:hidden;
+    position:absolute;
+    top:50%;
+    transform: translateY(-50%);
+    right:5%;
+    z-index:-11;
+
+}
+@media (min-width: 768px) {
+    .auth-image-side{
+        visibility:visible;
+    }
+}
+
+.step-counter {
+    text-align: left;
+}
+
+
+/* greeting user */
+.greetusr{
+    font-weight:600;
+
+}
+/* progress-bar */
+
+.progress-container{
+    height:3px;
+    position:fixed;
+    top:90px;
+    left:0;
+    width:100%;
+    background-color: rgba(0, 0, 0, 0.05);
+
+
+}
+.progress-bar{
+    height:4px;
+    background-color: #6c63ff;
+    transition:width 0.4s ease-in-out;
+    box-shadow:0 0 5px rgba(26, 137, 23 ,0.2);
+}
+
+
+.font-ara{
+    font-family: "Cairo Play", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.alert{
+    position: absolute;
+    top: 90px;
+    left: 2px;
+    font-size: 11px;
+    padding:10px 15px;
+
+    border-left: 2px solid #1a8917; /* أخضر ميديوم */
+    color: #555;
+
+}
+
+
+/* ------------------ Mobile First---------------- */
+/* --------start header---------- */
+.header{
+    position:fixed;
+    height:90px;
+    width:100%;
+    background-color: #f7f4ed;
+    box-shadow: 0 0 10px #ddd;
+
+}
+
+.header .container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 0;
+    flex-direction:column;
+
+}
+
+.header-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+@media (min-width: 768px) {
+    .header-top{
+        width:100%;
+    }
+}
+.header .logo a{
+    color: var(--primary-color);
+    font-size: 26px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:50px;
+}
+
+
+.header .nav{
+    display:none;
+
+}
+ .header .nav-add{
+        display:flex;
+        flex-direction:row;
+        justify-content:space-around;
+        align-items:center;
+    }
+
+    .header .container .nav-add li a{
+            padding: 0 10px;
+            color:#191919;
+            font-size:15px;
+
+    }
+
+@media (min-width: 768px) {
+    .header .nav{
+        display:block;
+
+    }
+    .header .nav{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+    }
+
+    .header .container .nav li a{
+            padding: 0 10px;
+            color:#191919;
+            font-size:15px;
+
+    }
+}
+
+/* --------end header--------- */
+
+
+/* --------start main-------- */
+.main{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    flex:1;
+    padding-top:90px;
+    text-align:center;
+}
+@media(min-width:768px){
+    .main{
+        text-align: initial;
+
+    }
+}
+/* -------end main-------- */
+
+/* ----start footer---- */
+.footer{
+    width: 100%;
+    background-color: #000000;
+
+}
+
+.footer .container{
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    padding-top:10px;
+    padding-bottom:10px;
+
+}
+
+.footer .container ul{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.footer .container ul li {
+    padding:0 10px;
+}
+
+.footer .container ul li a{
+    color:white;
+}
+
+/* ---end footer */
+
+
+
+/* --------------------------------------registration--------------------- */
+#registration{
+    background-color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:80vh;
+    padding:20px;
+
+}
+
+#registration .container{
+    max-width:80%;
+    text-align:center;
+}
+@media (min-width: 768px) {
+    #registration{
+         background-color:#f7f4ed;
+    }
+
+    #registration .container{
+        max-width:60%;
+        }
+}
+#registration .container h2{
+    font-family:"gt-super", Georgia, serif;
+    font-size:28px;
+    font-weight:400;
+    margin-bottom:15px;
+    color:#292929;
+}
+
+.auth-subtitle{
+    color: #757575;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+#registration .container form {
+    display:flex;
+    flex-direction:column;
+}
+
+#registration .container form input{
+    background-color: #f2f2f2;
+    margin-bottom: 12px;
+    padding: 10px 0;
+    padding-left: 15px;
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #e6e6e6;
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+#registration .container form input:focus{
+    border-bottom-color: #292929;
+}
+
+#registration .container form button{
+    margin-top:30px;
+    max-width:50%;
+    color:white;
+    background-color:#191919;
+    border:none;
+    padding:12px 15px;
+    border-radius:99px;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.2s;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#registration .container form button:hover {
+    background-color: #000000;
+}
+
+.u-form a{
+        text-decoration: underline;
+        cursor: pointer;
+}
+
+.notice{
+    font-size: 13px;
+     color: #757575;
+}
+/* -------------------end registration-------- */
+
+
+/* --------------------------------------start.html--------------------- */
+
+
+/* العنوان الرئيسي */
+.start-title {
+    color: #2c3e50;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+}
+/* الوصف */
+.start-description {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 2.5rem;
+}
+
+/* زر البدء */
+.btn-start {
+    width:fit-content;
+    background-color: var(--primary-color); /* لون أخضر هادئ */
+    color: white;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: none;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(39, 174, 96, 0.3);
+    margin:0 auto;
+}
+
+.btn-start:hover {
+    background-color: #219150;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(39, 174, 96, 0.4);
+    color: white;
+}
+
+.secondary{
+    background-color:var(--secondary-color);
+    margin-top:8px;
+}
+.secondary:hover{
+    box-shadow: 0 6px 20px rgba(230, 126, 34, 0.4);
+    background-color: #b36521;
+}
+@media (min-width:768px){
+    .btn-start {
+        margin:0;
+
+    }
+}
+/* ---------------end start------------ */
+
+
+/* -------------------JOURNEY---------------------- */
+#journey{
+
+    font-family: "Mozilla Text", sans-serif;
+    line-height: 1.8;
+}
+#journey .container{
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 20px;
+}
+#journey .container .title-sec{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 80px;
+    margin-bottom: 40px;
+}
+
+
+#journey .container .title-sec h1{
+
+    margin-bottom:0;
+    font-size: 30px;
+    color: var(--primary-color);
+
+
+}
+
+#journey .container .title-sec p{
+    margin-top:0;
+    color: #7f8c8d;
+    font-style: italic;
+}
+
+#journey .container article{
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 20px;
+}
+#journey .container article .content-title{
+    text-align:start;
+    margin-left:15px;
+    font-family: "Inter", sans-serif;
+}
+
+#journey .container .media-wrapper {
+    width:100%;
+    text-align:center;
+}
+
+#journey .container .media-wrapper .responsive-img{
+    max-width:100%;
+    aspect-ratio:9/9;
+    object-fit:cover;
+    margin:20px auto;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    border:1px solid #eee;
+
+}
+
+.content-text{
+    font-family: "Montserrat", sans-serif;
+    font-weight:400;
+    font-size: 1.25rem;
+    text-align: initial;
+    margin-bottom: 30px;
+    color: #34495e;
+}
+.quiz-box{
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid #f1f1f1;
+    margin: 40px 0;
+}
+.quiz-box .question{
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+
+}
+.option-card {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 12px;
+    background: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.option-card:hover {
+    background: #e8f5e9;
+    border-color: var(--primary-color);
+}
+
+.option-card input {
+    margin: 0 10px;
+}
+
+/* 8. الهوامش (Margin Section) */
+.margin-section {
+    background: linear-gradient(180deg, #a29bfe 0%, #6c63ff 50%, #4834d4 100%);
+    padding: 20px;
+    border-right: 5px solid var(--accent-color);
+    margin: 40px 0;
+    border-radius: 4px;
+}
+
+.margin{
+    font-size:smaller;
+    color: #141130;
+    text-shadow: 1px 1px 2px rgb(0 0 0 / 20%);
+    font-weight: 600;
+
+}
+.margin-text{
+    color: #EBE9FF;
+    text-shadow: 1px 1px 2px rgb(0 0 0 / 20%);
+    font-weight: 600;
+}
+.margin-item li{
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    border-left: 4px solid #a29bfe;
+}
+[dir="ltr"] .margin-section {
+    border-right: none;
+    border-left: 5px solid var(--accent-color);
+}
+
+/* 9. أزرار التنقل (Buttons) */
+.btn-group {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.btn-jrny, .btn-next {
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: var(--transition);
+    border: none;
+    cursor: pointer;
+}
+
+.btn-jrny {
+    background: #eee;
+    color: #555;
+}
+
+.btn-jrny:hover {
+    background: #ddd;
+}
+
+.primary {
+    background: var(--primary-color);
+    color: white;
+}
+
+.primary:hover {
+    background: #1b5e20;
+    box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+}
+
+
+.recorrect-box{
+    padding: 10px;
+    border: 2px solid #27ae60;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    background-color: #f7f4ed;
+}
+
+
+/* --------------------END JOURNEY----------------- */
+
+
+@media (min-width:767px){
+    .container{
+        width: 750px;
+    }
+}
+
+@media(min-width:992px){
+    .container{
+        width: 970px;
+    }
+}
+
+@media (min-width:1200px){
+    .container{
+        width: 1170px;
+    }
+}
+

@@ -1,0 +1,48 @@
+<!-- extending layout -->
+{% extends "layout.html" %}
+
+{% block title %} <title> WELCOME </title>{% endblock %}
+
+{% block body %}
+    <!-- Start main -->
+    <div class="main">
+        <!-- Title -->
+        <h1 class="start-title"> Al Sera Nabawia</h1>
+        <!-- Description -->
+        <p class="start-description"> Learn About the Prophet Mohmmed</p>
+        <p class="start-description"> Join us on a journey to get to know the Messenger of God, the Prophet of Islam, Muhammad bin Abdullah, from his birth until his youth</p>
+        <!-- decorator-img -->
+        <div class="auth-image-side" id="image-left">
+            <img src="../static/images/undraw_clouds_bmtk.svg" alt="Decoration">
+        </div>
+
+        <!-- if sign in  -->
+        {% if session.user_id %}
+
+           {% if not is_finished %}
+                <a href="/journey" class="btn-start"> Continue Journey</a>
+            {% endif %}
+            <a href="/begin"  class="btn-start secondary" > Restart Journey</a>
+
+
+            <div class="auth-image-side">
+                <img src="../static/images/undraw_tree-swing_5010.svg" alt="Decoration">
+            </div>
+        <!-- if not signed in -->
+        {% else %}
+
+            <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+                <a href="/login" class="btn-start">Login To Start</a>
+                <a href="/register" class="btn btn-outline-secondary rounded-pill px-4">Create Account</a>
+
+            </div>
+            <div class="auth-image-side">
+                    <img src="../static/images/undraw_relaxing-outdoors_s653.svg" alt="Decoration">
+            </div>
+        {% endif %}
+
+    </div>
+    <!-- End main -->
+{% endblock %}
+
+
